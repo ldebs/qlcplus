@@ -33,6 +33,8 @@ Section: misc
 Architecture: all
 Depends:
  ${misc:Depends},
+Breaks: qlcplus (<< 4.14.5)
+Replaces: qlcplus (<< 4.14.5)
 Description: Q Light Controller Plus - architecture independent data
  Software lighting desk for controlling professional lighting fixtures.
  .
@@ -46,6 +48,8 @@ Depends:
  ${shlibs:Depends},
  ${misc:Depends},
  qlcplus-data,
+Breaks: qlcplus-data (<< 4.14.5)
+Replaces: qlcplus-data (<< 4.14.5)
 Recommends:
  libsndfile1,
  libqt6multimedia6,
