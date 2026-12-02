@@ -70,3 +70,4 @@ debian/qlcplus-data/
 debian/qlcplus-dbg/
 debian/qlcplus5-dbg/
 debian/tmp/
+out-arm64/
